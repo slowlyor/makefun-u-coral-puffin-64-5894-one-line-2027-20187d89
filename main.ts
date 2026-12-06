@@ -10,8 +10,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 // The entry: one sentence, one specific call, no hedging.
+// Revised: "never was" instead of "isn't" — the punch lands on the
+// dollar's whole history, not just its present value.
 const ENTRY =
-  "Bitcoin hits $1 million in 2027, not because it is worth that much, but because the dollar finally admits it isn't.";
+  "Bitcoin hits $1 million in 2027, not because it is worth that much, but because the dollar finally admits it never was.";
 
 const OUT = "/output/entry.txt";
 
